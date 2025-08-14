@@ -13,6 +13,12 @@ class Walker {
     point(this.x, this.y);
   }
   
+  void mouse_steps() {
+      
+  
+  
+  }
+  
   void horizontal_step() {
     float r = random(1);
     
