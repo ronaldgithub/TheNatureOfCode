@@ -13,6 +13,20 @@ class Walker {
     point(this.x, this.y);
   }
   
+  void horizontal_step() {
+    float r = random(1);
+    
+    if (r < 0.4) {
+      x++;
+    } else if ( r < 0.6) {
+      x--;
+    } else if ( r < 0.8) {
+      y++;
+    } else {
+      y--;
+    }  
+  }
+  
  void step() {
     int choice = floor(random(4));
     

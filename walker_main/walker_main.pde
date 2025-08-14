@@ -8,6 +8,7 @@ void setup() {
 }
 
 void draw() {
-  walker.step();
+   walker.step();
+  //walker.horizontal_step();
   walker.show();
 }
