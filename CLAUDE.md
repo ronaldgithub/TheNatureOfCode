@@ -34,6 +34,7 @@ This repo is Ronald's personal study of *The Nature of Code* (Daniel Shiffman, *
   ```
 
   `Invoke-Sketch` is a function in Ronald's PowerShell profile (`Documents\PowerShell\profile.ps1`). Class tabs (e.g. `Walker.pde`) don't get a Run block.
+- Every sketch folder gets a `NOTES.md` with the explanation Claude gave in the conversation, so Ronald can reread it later. It covers what the sketch does, the code step by step, the key idea, and things to try. Explanations given later in chat about that sketch are added to the same file. Processing ignores `.md` files, so they can live in the sketch folder. The chapter's `NOTES.md` links to them.
 - After creating or changing a sketch, check that it compiles: `Processing.exe cli --sketch=<folder> --output=<temp dir> --force --build`.
 - Naming: `Example_<ch>_<n>_<Name>`, `Exercise_<ch>_<n>_<Name>`, `Sketch_<Name>` (Introduction uses `I` as the chapter, e.g. `Example_I_1_RandomWalk`).
 - Chapter 5 uses the Box2D for Processing and toxiclibs libraries.
