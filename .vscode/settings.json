@@ -1,0 +1,6 @@
+{
+  // Processing sketches are Java underneath: highlight .pde files as Java.
+  "files.associations": {
+    "*.pde": "java"
+  }
+}
