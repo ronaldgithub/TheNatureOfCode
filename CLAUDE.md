@@ -24,6 +24,17 @@ This repo is Ronald's personal study of *The Nature of Code* (Daniel Shiffman, *
 
 - Processing (Java mode), in the 1st-edition style: `setup()`/`draw()`, `PVector`, `PVector.add/sub/mult/div`, classes in separate tabs (`.pde` files) in the same sketch folder.
 - The sketch folder name must equal the main `.pde` file name.
+- Every main `.pde` file starts with a header: the example/exercise title, the book section, and a **Run** block with the exact commands for that sketch (relative to the repo root):
+
+  ```java
+  // Run (from the repo root):
+  //   Invoke-Sketch NN_Chapter\sketches\<SketchName>
+  //   & "C:\Program Files\Processing\Processing.exe" cli --sketch="NN_Chapter\sketches\<SketchName>" --run
+  //   or press Ctrl+Shift+B in VS Code with this file open
+  ```
+
+  `Invoke-Sketch` is a function in Ronald's PowerShell profile (`Documents\PowerShell\profile.ps1`). Class tabs (e.g. `Walker.pde`) don't get a Run block.
+- After creating or changing a sketch, check that it compiles: `Processing.exe cli --sketch=<folder> --output=<temp dir> --force --build`.
 - Naming: `Example_<ch>_<n>_<Name>`, `Exercise_<ch>_<n>_<Name>`, `Sketch_<Name>` (Introduction uses `I` as the chapter, e.g. `Example_I_1_RandomWalk`).
 - Chapter 5 uses the Box2D for Processing and toxiclibs libraries.
 - Processing can't be run from here. Ask Ronald to run a sketch and describe or screenshot the result when behavior matters.
@@ -31,6 +42,7 @@ This repo is Ronald's personal study of *The Nature of Code* (Daniel Shiffman, *
 ## Keeping track of progress
 
 When Ronald finishes a section, example or exercise:
+
 1. Tick the section in that chapter's `NOTES.md` and add the sketch under *Examples* or *Exercises done*.
 2. Help him write a short note in his own words under *Key concepts*. Suggest the wording; he decides.
 3. When a chapter is finished, update the status in the README progress table (☐ → ▶ → ☑).

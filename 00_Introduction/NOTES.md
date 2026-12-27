@@ -17,6 +17,7 @@ Source: [Introduction.pdf](Introduction.pdf) (pages 22-47 of the full book)
 
 ## Examples typed in / run
 - Example I.1: Traditional random walk -> `sketches/Example_I_1_RandomWalk` (first Walker, Aug 2025)
+- Example I.2: Random number distribution -> `sketches/Example_I_2_RandomDistribution`
 
 ## Exercises done
 -
