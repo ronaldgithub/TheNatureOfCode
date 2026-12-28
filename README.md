@@ -7,7 +7,7 @@ Working through *The Nature of Code* by Daniel Shiffman (1st edition, Processing
 | # | Chapter | Folder | Status |
 |---|---|---|---|
 | I | Introduction (randomness, Perlin noise) | [00_Introduction](00_Introduction/NOTES.md) | ▶ in progress |
-| 1 | Vectors | [01_Vectors](01_Vectors/NOTES.md) | ☐ |
+| 1 | Vectors | [01_Vectors](01_Vectors/NOTES.md) | ▶ in progress |
 | 2 | Forces | [02_Forces](02_Forces/NOTES.md) | ☐ |
 | 3 | Oscillation | [03_Oscillation](03_Oscillation/NOTES.md) | ☐ |
 | 4 | Particle Systems | [04_ParticleSystems](04_ParticleSystems/NOTES.md) | ☐ |
