@@ -16,7 +16,10 @@ Source: [NeuralNetworks.pdf](NeuralNetworks.pdf) (pages 465-501 of the full book
 -
 
 ## Examples typed in / run
--
+- Example 10.1: The Perceptron -> [sketches/Example_10_1_Perceptron](sketches/Example_10_1_Perceptron/NOTES.md)
+- Example 10.2: Perceptron steering -> [sketches/Example_10_2_PerceptronSteering](sketches/Example_10_2_PerceptronSteering/NOTES.md)
+- Example 10.3: Neural network diagram -> [sketches/Example_10_3_NetworkDiagram](sketches/Example_10_3_NetworkDiagram/NOTES.md)
+- Example 10.4: Animating neural network diagram -> [sketches/Example_10_4_NetworkAnimation](sketches/Example_10_4_NetworkAnimation/NOTES.md)
 
 ## Exercises done
 -

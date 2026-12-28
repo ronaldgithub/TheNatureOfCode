@@ -16,7 +16,7 @@ Working through *The Nature of Code* by Daniel Shiffman (1st edition, Processing
 | 7 | Cellular Automata | [07_CellularAutomata](07_CellularAutomata/NOTES.md) | ▶ in progress |
 | 8 | Fractals | [08_Fractals](08_Fractals/NOTES.md) | ▶ in progress |
 | 9 | The Evolution of Code (genetic algorithms) | [09_EvolutionOfCode](09_EvolutionOfCode/NOTES.md) | ▶ in progress |
-| 10 | Neural Networks | [10_NeuralNetworks](10_NeuralNetworks/NOTES.md) | ☐ |
+| 10 | Neural Networks | [10_NeuralNetworks](10_NeuralNetworks/NOTES.md) | ▶ in progress |
 
 Legend: ☐ not started · ▶ in progress · ☑ done
 
