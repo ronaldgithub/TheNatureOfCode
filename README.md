@@ -14,7 +14,7 @@ Working through *The Nature of Code* by Daniel Shiffman (1st edition, Processing
 | 5 | Physics Libraries (Box2D, toxiclibs) | [05_PhysicsLibraries](05_PhysicsLibraries/NOTES.md) | ▶ in progress |
 | 6 | Autonomous Agents | [06_AutonomousAgents](06_AutonomousAgents/NOTES.md) | ▶ in progress |
 | 7 | Cellular Automata | [07_CellularAutomata](07_CellularAutomata/NOTES.md) | ▶ in progress |
-| 8 | Fractals | [08_Fractals](08_Fractals/NOTES.md) | ☐ |
+| 8 | Fractals | [08_Fractals](08_Fractals/NOTES.md) | ▶ in progress |
 | 9 | The Evolution of Code (genetic algorithms) | [09_EvolutionOfCode](09_EvolutionOfCode/NOTES.md) | ☐ |
 | 10 | Neural Networks | [10_NeuralNetworks](10_NeuralNetworks/NOTES.md) | ☐ |
 
