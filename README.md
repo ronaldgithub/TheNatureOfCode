@@ -10,7 +10,7 @@ Working through *The Nature of Code* by Daniel Shiffman (1st edition, Processing
 | 1 | Vectors | [01_Vectors](01_Vectors/NOTES.md) | ▶ in progress |
 | 2 | Forces | [02_Forces](02_Forces/NOTES.md) | ▶ in progress |
 | 3 | Oscillation | [03_Oscillation](03_Oscillation/NOTES.md) | ▶ in progress |
-| 4 | Particle Systems | [04_ParticleSystems](04_ParticleSystems/NOTES.md) | ☐ |
+| 4 | Particle Systems | [04_ParticleSystems](04_ParticleSystems/NOTES.md) | ▶ in progress |
 | 5 | Physics Libraries (Box2D, toxiclibs) | [05_PhysicsLibraries](05_PhysicsLibraries/NOTES.md) | ☐ |
 | 6 | Autonomous Agents | [06_AutonomousAgents](06_AutonomousAgents/NOTES.md) | ☐ |
 | 7 | Cellular Automata | [07_CellularAutomata](07_CellularAutomata/NOTES.md) | ☐ |
