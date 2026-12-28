@@ -9,7 +9,7 @@ Working through *The Nature of Code* by Daniel Shiffman (1st edition, Processing
 | I | Introduction (randomness, Perlin noise) | [00_Introduction](00_Introduction/NOTES.md) | ▶ in progress |
 | 1 | Vectors | [01_Vectors](01_Vectors/NOTES.md) | ▶ in progress |
 | 2 | Forces | [02_Forces](02_Forces/NOTES.md) | ▶ in progress |
-| 3 | Oscillation | [03_Oscillation](03_Oscillation/NOTES.md) | ☐ |
+| 3 | Oscillation | [03_Oscillation](03_Oscillation/NOTES.md) | ▶ in progress |
 | 4 | Particle Systems | [04_ParticleSystems](04_ParticleSystems/NOTES.md) | ☐ |
 | 5 | Physics Libraries (Box2D, toxiclibs) | [05_PhysicsLibraries](05_PhysicsLibraries/NOTES.md) | ☐ |
 | 6 | Autonomous Agents | [06_AutonomousAgents](06_AutonomousAgents/NOTES.md) | ☐ |
