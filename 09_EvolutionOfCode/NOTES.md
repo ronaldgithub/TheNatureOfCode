@@ -21,7 +21,11 @@ Source: [EvolutionOfCode.pdf](EvolutionOfCode.pdf) (pages 411-464 of the full bo
 -
 
 ## Examples typed in / run
--
+- Example 9.1: Genetic algorithm: Evolving Shakespeare -> [sketches/Example_9_1_EvolvingShakespeare](sketches/Example_9_1_EvolvingShakespeare/NOTES.md)
+- Example 9.2: Simple Smart Rockets -> [sketches/Example_9_2_SimpleSmartRockets](sketches/Example_9_2_SimpleSmartRockets/NOTES.md)
+- Example 9.3: Smart Rockets -> [sketches/Example_9_3_SmartRockets](sketches/Example_9_3_SmartRockets/NOTES.md)
+- Example 9.4: Interactive selection -> [sketches/Example_9_4_InteractiveSelection](sketches/Example_9_4_InteractiveSelection/NOTES.md)
+- Example 9.5: Evolution ecosystem -> [sketches/Example_9_5_EvolutionEcosystem](sketches/Example_9_5_EvolutionEcosystem/NOTES.md)
 
 ## Exercises done
 -
