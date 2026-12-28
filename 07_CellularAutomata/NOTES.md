@@ -17,7 +17,9 @@ Source: [CellularAutomata.pdf](CellularAutomata.pdf) (pages 344-375 of the full 
 -
 
 ## Examples typed in / run
--
+- Example 7.1: Wolfram elementary cellular automata -> [sketches/Example_7_1_WolframCA](sketches/Example_7_1_WolframCA/NOTES.md)
+- Example 7.2: Game of Life -> [sketches/Example_7_2_GameOfLife](sketches/Example_7_2_GameOfLife/NOTES.md)
+- Example 7.3: Game of Life OOP -> [sketches/Example_7_3_GameOfLifeOOP](sketches/Example_7_3_GameOfLifeOOP/NOTES.md)
 
 ## Exercises done
 -
