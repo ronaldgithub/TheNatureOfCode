@@ -68,6 +68,19 @@ void setup() {
     int answer = 1;
     if (y < f(x)) answer = -1;
     training[i] = new Trainer(x, y, answer);
+    // Five made-up examples of what ends up in training[]:
+    //
+    //   i  |    x    |    y    | f(x) = 2x+1 | y < f(x)? | answer | inputs
+    //   ---+---------+---------+-------------+-----------+--------+-----------------------
+    //   0  |   37.5  |  -82.1  |     76.0    |    yes    |   -1   | {  37.5,  -82.1, 1 }
+    //   1  | -120.4  |   30.2  |   -239.8    |    no     |   +1   | {-120.4,   30.2, 1 }
+    //   2  |   81.9  |  170.6  |    164.8    |    no     |   +1   | {  81.9,  170.6, 1 }
+    //   3  |  -61.3  | -190.7  |   -121.6    |    yes    |   -1   | { -61.3, -190.7, 1 }
+    //   4  |    0.0  |    0.0  |      1.0    |    yes    |   -1   | {   0.0,    0.0, 1 }
+    //
+    // inputs[2] is always 1: the bias (see Trainer.pde). Row 2 lies just
+    // below the line on screen (170.6 vs 164.8), a "hard" point. Row 4 is
+    // the origin: without the bias the weighted sum there is always 0.
   }
 }
 

@@ -85,6 +85,26 @@ if (y < f(x)) answer = -1;
 
 The program **knows** the right answer (it has the formula), just like we knew "to be or not to be" in Chapter 9. We don't need a perceptron for this. The point is to show the algorithm on a problem where we can easily check it works.
 
+### Example data
+
+Five made-up training points, as `setup()` makes them (also in a comment in the sketch):
+
+| i | x | y | f(x) = 2x+1 | y < f(x)? | answer | inputs |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | 37.5 | -82.1 | 76.0 | yes | -1 | { 37.5, -82.1, 1 } |
+| 1 | -120.4 | 30.2 | -239.8 | no | +1 | { -120.4, 30.2, 1 } |
+| 2 | 81.9 | 170.6 | 164.8 | no | +1 | { 81.9, 170.6, 1 } |
+| 3 | -61.3 | -190.7 | -121.6 | yes | -1 | { -61.3, -190.7, 1 } |
+| 4 | 0.0 | 0.0 | 1.0 | yes | -1 | { 0.0, 0.0, 1 } |
+
+- **x and y** are random values between −200 and 200, from `random(-width/2, width/2)` and `random(-height/2, height/2)`.
+- **answer** is −1 if y < f(x), otherwise +1.
+- **inputs** is what `Trainer` stores. The third value is always 1, for the bias.
+- **Row 2** lies very close to the line (170.6 against 164.8). Points like this are the hardest for the perceptron to get right.
+- **Row 4** is the origin. It shows why the bias is needed: without it, the weighted sum there is always 0.
+
+*Try it:* is (100, 100) a −1 or a +1? Work out f(100) first.
+
 ### Above or below?
 
 In Processing, y points **down**. So `y < f(x)` means the point is **higher on screen** than the line: answer -1, drawn black once the perceptron learned. Points lower on screen: +1, open circles.
@@ -98,6 +118,44 @@ The perceptron switches between +1 and -1 where the sum is 0: `w0*x + w1*y + w2 
 `draw()` trains on just **one** point per frame and then draws all points up to `count` with the current guesses, so you can watch it learn. After 2000 points, `count` wraps around to 0.
 
 `frameRate(5)` in `setup()` slows it down a lot (the default is 60 frames per second), so you can follow each step. Since it trains one point per frame, this also means 5 training steps per second.
+
+### Wrapping around with `%`
+
+```java
+count = (count + 1) % training.length;
+```
+
+This line moves to the next training point, and after the last one it starts over at the first.
+
+`%` (modulo) gives the **remainder** after dividing. `training.length` is 2000, so:
+
+| count | count + 1 | (count + 1) % 2000 |
+| --- | --- | --- |
+| 0 | 1 | 1 |
+| 1 | 2 | 2 |
+| ... | ... | ... |
+| 1998 | 1999 | 1999 |
+| 1999 | 2000 | **0** |
+
+As long as `count + 1` is smaller than 2000, the remainder is just `count + 1`. Once it reaches 2000, the remainder is 0 and counting starts again.
+
+**Why it's needed:** the array only has indexes 0 to 1999. Without `% training.length`, `count` would become 2000 and `training[count]` would crash with an `ArrayIndexOutOfBoundsException`.
+
+It's the same as:
+
+```java
+count++;
+if (count == training.length) count = 0;
+```
+
+The modulo version just fits on one line. Writing `training.length` instead of `2000` means it still works if you change the array size.
+
+**`count` does two jobs in `draw()`:**
+
+1. In `ptron.train(training[count]...)` it picks the point to train on now.
+2. In the drawing loop (`for (int i = 0; i < count; i++)`) it says how many points to draw.
+
+*Think about it:* at 5 fps, `count` wraps around at frame 2000, after about 6.5 minutes. What will you see on the screen at that moment, and does the perceptron forget what it learned?
 
 ### Loop counter (added)
 
