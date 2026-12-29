@@ -13,6 +13,10 @@ A gray line crosses the window diagonally: y = 2x + 1. Small circles appear one 
 
 (The gray and black lines are added from the web version; the book only draws the circles.)
 
+![After training: the black line lies on the gray line](Example_10_1_Perceptron.png)
+
+After training, the black line covers the gray one. Every point to the upper right is black (answer −1, because y < f(x)) and every point to the lower left is open. The line slopes *down* to the right because y points down in Processing: as x grows, 2x + 1 grows, so the line moves lower on screen.
+
 ## Neural networks (10.1)
 
 A computer is great at fast, exact calculation, but bad at things a brain does easily, like recognizing a face. An **artificial neural network** is a model loosely inspired by the brain: many simple units (neurons) connected together. Its strength is that it can **learn**: it adjusts itself based on examples. Three kinds of learning:
@@ -65,7 +69,7 @@ The output is only +1 or -1, so the error is 0 (correct), +2 or -2. Compare with
 
 ### Adjusting the weights
 
-```
+```text
 new weight = weight + error * input * c
 ```
 
