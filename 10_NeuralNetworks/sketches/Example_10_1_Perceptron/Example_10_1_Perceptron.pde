@@ -58,6 +58,7 @@ float f(float x) {
 
 void setup() {
   size(400, 400);
+  frameRate(5);                // default is 60: slow, so you can watch each step
   ptron = new Perceptron(3);   // 3 inputs: x, y and the bias
 
   // Make 2000 training points with the correct answer
@@ -103,4 +104,10 @@ void draw() {
     else           fill(0);
     ellipse(training[i].inputs[0], training[i].inputs[1], 8, 8);
   }
+
+  // Loop counter in the bottom left. We are still translated, so the
+  // bottom-left corner is (-width/2, height/2).
+  fill(0);
+  textSize(16);
+  text("[" + frameCount + "]", -width/2 + 5, height/2 - 5);
 }

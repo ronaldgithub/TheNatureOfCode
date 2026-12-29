@@ -97,6 +97,12 @@ The perceptron switches between +1 and -1 where the sum is 0: `w0*x + w1*y + w2 
 
 `draw()` trains on just **one** point per frame and then draws all points up to `count` with the current guesses, so you can watch it learn. After 2000 points, `count` wraps around to 0.
 
+`frameRate(5)` in `setup()` slows it down a lot (the default is 60 frames per second), so you can follow each step. Since it trains one point per frame, this also means 5 training steps per second.
+
+### Loop counter (added)
+
+The bottom-left corner shows `[n]`: the number of times `draw()` has run, which is Processing's built-in `frameCount`. Because it trains one point per frame, n is also the number of training steps so far. (`count` wraps back to 0 after 2000; `frameCount` keeps going.) The text is drawn while the coordinate system is still translated, so the bottom-left corner is `(-width/2, height/2)`, not `(0, height)`.
+
 ## Key idea
 
 A perceptron = weighted sum of inputs + activation function. It learns by nudging each weight by error × input × learning constant. With a bias input, it can learn any straight dividing line.
