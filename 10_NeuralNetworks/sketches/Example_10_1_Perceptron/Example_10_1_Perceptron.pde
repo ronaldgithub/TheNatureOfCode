@@ -18,6 +18,40 @@ Trainer[] training = new Trainer[2000];  // 2000 training points
 int count = 0;
 
 // The formula for a line
+//
+// Where y = 2x + 1 lies in the 400x400 window (screen coordinates).
+// draw() uses translate(width/2, height/2), so x and y in f() run from
+// -200 to 200 and o = screen (200,200) is (0,0) for f(). The line is
+// steep (slope 2) and goes DOWN to the right, because y points down:
+// it enters at the top at x ~ 100 and leaves at the bottom at x ~ 300.
+//
+//   (0,0)                               (400,0)
+//   +-----------------------------------------+
+//   |          \                              |
+//   |           \                             |
+//   |            \                            |
+//   |             \                           |
+//   |              \                          |
+//   |               \        black: -1        |
+//   |                \                        |
+//   |                 \                       |
+//   |                  \                      |
+//   |                   \                     |
+//   |                    o                    |
+//   |                     \                   |
+//   |                      \                  |
+//   |                       \                 |
+//   |                        \                |
+//   |    open: +1             \               |
+//   |                          \              |
+//   |                           \             |
+//   |                            \            |
+//   |                             \           |
+//   |                              \          |
+//   +-----------------------------------------+
+//   (0,400)                           (400,400)
+//
+// black: -1 = y < f(x) (above the line on screen), open: +1 = below it.
 float f(float x) {
   return 2*x+1;
 }
