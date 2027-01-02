@@ -1,0 +1,25 @@
+{
+  // Run the Processing sketch of the currently open .pde file.
+  // Open any .pde file in a sketch folder and press Ctrl+Shift+B.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Processing: Run sketch",
+      "type": "process",
+      "command": "C:\\Program Files\\Processing\\Processing.exe",
+      "args": ["cli", "--sketch=${fileDirname}", "--run"],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Processing: Run sketch (fullscreen)",
+      "type": "process",
+      "command": "C:\\Program Files\\Processing\\Processing.exe",
+      "args": ["cli", "--sketch=${fileDirname}", "--present"],
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

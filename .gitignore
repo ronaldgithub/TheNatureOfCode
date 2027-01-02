@@ -1,0 +1,9 @@
+# Book PDFs stay local (regenerate with: python -W ignore tools/split_pdf.py)
+*.pdf
+
+# Processing export / build output
+**/application.*/
+**/out/
+
+# Python
+__pycache__/
